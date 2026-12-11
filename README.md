@@ -310,7 +310,7 @@ The overall measurement coverage (1.11%, 9,042 of 813,540) is not spread evenly 
 
 ## Process note
 
-Code and documentation were developed with AI assistance (Claude). I ran the pipeline on the real MIMIC-IV data and checked the results myself.
+I designed and implemented the ETL pipeline, ran it on the real MIMIC-IV dataset, and checked the reported results myself. I used Claude (Anthropic) as a coding and editing assistant for implementation support and report editing.
 
 ## Dataset citations
 
